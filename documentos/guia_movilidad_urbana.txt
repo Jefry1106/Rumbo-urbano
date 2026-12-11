@@ -1,0 +1,18 @@
+Guía orientativa de movilidad urbana
+
+Propósito
+Apoyar la decisión de desplazamiento con información de rutas y servicios basada en OpenStreetMap. La herramienta no reemplaza la verificación local ni un servicio oficial de transporte.
+
+Cómo describir una solicitud
+Incluya un origen y un destino reconocibles, el modo preferido (a pie, bicicleta o automóvil) y restricciones relevantes, por ejemplo evitar escaleras o necesitar un servicio de salud cercano. Puede compartir ubicación del navegador como origen si lo desea.
+
+Lectura de resultados
+Las distancias y duraciones son estimaciones del motor de rutas. No incluyen tráfico en vivo, cierres, tarifas ni horarios. Las distancias a servicios cercanos son aproximadas en línea recta. Compruebe disponibilidad, accesibilidad y condiciones del trayecto antes de salir.
+
+Privacidad
+Comparta solo la información necesaria. La ubicación se usa para la consulta solicitada y el caso se conserva localmente en la base SQLite de la aplicación. No incluya datos personales de terceros.
+
+Fuentes de datos
+OpenStreetMap contributors (ODbL): https://www.openstreetmap.org/copyright
+Geocodificación: Nominatim, https://nominatim.openstreetmap.org/
+Rutas: FOSSGIS OSRM, https://routing.openstreetmap.de/
