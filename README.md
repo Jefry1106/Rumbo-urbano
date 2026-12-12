@@ -108,7 +108,7 @@ La interfaz separa el registro de un caso del guardado de una recomendación: an
 
 ## 9. Instalación y ejecución en Windows (PowerShell)
 
-Abre dos terminales en la carpeta `Nexo-IA-main`: una para el servidor y otra para la interfaz.
+Abre dos terminales en la carpeta `Rumbo Urbano`: una para el servidor y otra para la interfaz.
 
 ### Terminal 1: servidor backend
 
@@ -123,7 +123,7 @@ if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 Abre `backend/.env` y reemplaza `GEMINI_API_KEY` por tu clave. Comprueba que el valor de `GEMINI_MODEL` corresponda a un modelo habilitado para esa clave. No publiques ni compartas el archivo `.env`, porque contiene una credencial privada. Luego inicia el servidor:
 
 ```powershell
-uvicorn main:app --reload
+python -m uvicorn main:app --reload
 ```
 
 La API queda disponible en `http://127.0.0.1:8000`; su documentación interactiva está en `http://127.0.0.1:8000/docs`.
